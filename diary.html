@@ -26,32 +26,32 @@
       line-height: 1.6;
       font-weight: 500;
       overflow: hidden;
-      color: #fff;
+      color: #371D19;
     }
 
     :root{
       /* ===== Layout ===== */
-      --sidebar-bg: #000;
+      --sidebar-bg: #ADCCF7;
       --sidebar-width: 95px;
       --page-offset: 95px;
 
       /* ===== Background panels ===== */
-      --left-bg: #000;
-      --right-bg: #000;
+      --left-bg: #ADCCF7;
+      --right-bg: #ADCCF7;
 
       /* ===== Left column colors ===== */
-      --left-top: #000;
-      --left-mid: #000;
-      --left-bot-a: #000;
-      --left-bot-b: #000;
+      --left-top: #ADCCF7;
+      --left-mid: #ADCCF7;
+      --left-bot-a: #ADCCF7;
+      --left-bot-b: #ADCCF7;
 
-      --text-gray-200: #999;
-      --main-color: #ff7d00;
+      --text-gray-200: #371D19;
+      --main-color: #371D19;
 		
     }
 
     .text-gray-200{ color: var(--text-gray-200) !important; }
-.text-black{ color: #fff !important; }
+.text-black{ color: #371D19 !important; }
 
     /* ================= Sidebar ================= */
     .sidebar{
@@ -68,7 +68,7 @@
     .sidebar a{
       padding: 10px 18px;
       font-size: 15px;
-      color: #fff;
+      color: #371D19;
       text-decoration: none;
     }
 
@@ -239,7 +239,7 @@
       left: -20px;   /* cancel left-inner padding */
       right: 0;
       height: 1px;
-      background: #fff;
+      background: #371D19;
       pointer-events: none;
     }
 
@@ -260,7 +260,7 @@
       left: calc(15px - var(--news-divider-offset, 20px));
       right: 0;
       height: 1px;
-      background: #fff;
+      background: #371D19;
       pointer-events: none;
     }
 .right-block a:first-child .project::before{
@@ -273,14 +273,14 @@
       margin: 0 0 0 0;
             padding-left: 2px;
       padding-right: 2px;
-      background: #fff;
-      color: #fff;
-     border: 1.5px solid #000;
+      background: var(--main-color);
+      color: #FFFFFF;
+     border: 1.5px solid #371D19;
             display: inline-block;
     }
 
     .custom-link{
-      color: #fff;
+      color: #371D19;
       text-decoration: underline;
     }
 /* separator between plain articles (your current structure) */
@@ -420,15 +420,15 @@
   .contact-icons > a[style] { font-size: 11.33px !important; }
 }
   
-    /* ===== Dark theme: color overrides only ===== */
-    html, body { background: #000; color: #fff; }
-    .sidebar, .page, .left-block, .left-stack, .right-block { color: #fff; }
-    .sidebar a, .custom-link { color: #fff; }
-    .contact-icons > a[style] { color: #fff !important; }
-    .contact-icons img { filter: invert(1); }
+    /* ===== Light blue and brown theme ===== */
+    html, body { background: #ADCCF7; color: #371D19; }
+    .sidebar, .page, .left-block, .left-stack, .right-block { color: #371D19; }
+    .sidebar a, .custom-link { color: #371D19; }
+    .contact-icons > a[style] { color: #371D19 !important; }
+    .contact-icons img { filter: url(#icon-brown); }
     .block-link + .block-link::before,
-    .project::after { background: #fff; }
-    .project h1 { background: var(--main-color); color: #000; border-color: var(--main-color); }
+    .project::after { background: #371D19; }
+    .project h1 { background: var(--main-color); color: #FFFFFF; border-color: var(--main-color); }
 
     /* Mobile: symmetric margins for news cards */
     @media (max-width: 900px) {
@@ -451,6 +451,19 @@
 
 
 <body>
+  <!-- Recolor contact icons to #371D19 while preserving their transparency. -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0"
+       aria-hidden="true" style="position:absolute; pointer-events:none;">
+    <defs>
+      <filter id="icon-brown" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix"
+          values="0 0 0 0 0.2156862745
+                  0 0 0 0 0.1137254902
+                  0 0 0 0 0.0980392157
+                  0 0 0 1 0" />
+      </filter>
+    </defs>
+  </svg>
   <!-- Sidebar -->
   <div class="sidebar">
     <a href="index.html">Home</span></a>
@@ -478,7 +491,7 @@
       <div class="contact-icons">
   <a href="static/pdf/2026cv_05.pdf" target="_blank"
      style="
-       color:#000;
+       color:#371D19;
 	  font-weight: 700;
        text-decoration:none;
        font-size:14px;
@@ -490,7 +503,7 @@
 
   <a href="static/pdf/cv_kor3.pdf" target="_blank"
      style="
-       color:#000;
+       color:#371D19;
        text-decoration:none;
 	  font-weight: 700;
        font-size:14px;
