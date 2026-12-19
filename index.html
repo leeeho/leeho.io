@@ -116,7 +116,7 @@
       width: 100%;
       display: flex;
       flex-direction: column;
-      border: 1px solid #371D19;
+      border: none;
     }
 
     .left-panel{
@@ -130,7 +130,7 @@
       display: flex;
       flex-direction: column;
       justify-content: center;
-      border-bottom: 1px solid #371D19;
+      border-bottom: none;
     }
 
     .left-panel.mid{
@@ -138,7 +138,7 @@
       flex: 0 0 12%;
       display: flex;
       align-items: center;
-      border-bottom: 1px solid #371D19;
+      border-bottom: none;
     }
 
     .left-panel.bot{
@@ -191,7 +191,7 @@
       flex-direction: column;
       background: var(--right-bg);
 
-      border: 1px solid #371D19;
+      border: none;
       border-left: 0;
       position: relative;
 
@@ -200,7 +200,7 @@
 
     /* top rule (always visible, no sticky bugs) */
     .right-block::before{
-      content: "";
+      content: none;
       position: absolute;
       top: 0;
       left: 0;
@@ -225,7 +225,7 @@
 
     /* single separator between items (full width to the page right) */
     .block-link + .block-link::before{
-      content: "";
+      content: none;
       position: absolute;
       top: 0;
       left: -20px;   /* cancel left-inner padding */
@@ -375,7 +375,7 @@
   }
 
   .left-stack{
-    border: 1px solid #371D19;
+    border: none;
   }
 
   /* left panels become natural heights */
@@ -397,9 +397,9 @@
   .right-block{
     height: auto;
     overflow: visible;
-    border: 1px solid #371D19;
+    border: none;
     border-top: 0;      /* share border with left-stack bottom edge visually */
-    border-left: 1px solid #371D19;
+    border-left: none;
     padding-top: 0;     /* remove the top-rule offset */
     position: relative;
   }
